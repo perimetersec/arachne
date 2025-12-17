@@ -12,4 +12,6 @@ abstract contract FuzzStorageVariables is FuzzConstants {
     bool internal _setActor = true;
     bool internal _debug = false;
     address internal currentActor;
+
+    address internal dummyContractAddress;
 }

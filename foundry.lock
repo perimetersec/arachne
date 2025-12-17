@@ -1,0 +1,8 @@
+{
+  "lib/fuzzlib": {
+    "tag": {
+      "name": "v1.0.0",
+      "rev": "00369e5d8f51b71ebbac5f440647a7b5568e7fba"
+    }
+  }
+}

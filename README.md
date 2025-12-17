@@ -2,6 +2,8 @@
 
 Arachne is a scaffolding framework built to streamline the development of large-scale fuzzing suites. It offers a range of helper functions and a solid structure to minimize setup time, allowing users to begin fuzzing quickly and efficiently, while keeping the codebase maintainable.
 
+Maintained by [Perimeter](https://www.perimetersec.io) – Leaders in securing DeFi using fuzzing since 2022.
+
 ## Usage
 
 ### New Repository
@@ -51,4 +53,4 @@ To install Medusa, follow the steps here: [Installation Guide](https://github.co
 
 ## Dependencies
 
-[Fuzzlib](https://github.com/perimetersec/fuzzlib) v0.3.1
+[Fuzzlib](https://github.com/perimetersec/fuzzlib) v1.0.0
