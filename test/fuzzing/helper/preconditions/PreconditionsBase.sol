@@ -3,14 +3,13 @@
 
 pragma solidity ^0.8.0;
 
-import "../../util/FunctionCalls.sol";
 import "../BeforeAfter.sol";
 
 /**
  * @dev Contains the functions and modifiers necessary before each function call. Also contains
  * helper functions used by all preconditions.
  */
-abstract contract PreconditionsBase is FunctionCalls, BeforeAfter {
+abstract contract PreconditionsBase is BeforeAfter {
     /**
      * @notice Modifier to set the current actor to the transaction sender
      */

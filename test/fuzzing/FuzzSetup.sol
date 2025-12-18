@@ -14,5 +14,8 @@ contract FuzzSetup is FuzzBase, FuzzStorageVariables {
      * @dev This function is called once at the beginning of the fuzzing process. It is used to set
      * up the initial state.
      */
-    function setup() internal { }
+    function setup() internal {
+        // Initialize storage variables
+        dummyContractAddress = address(0);
+    }
 }

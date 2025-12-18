@@ -17,7 +17,11 @@ contract HandlerDummy is PreconditionsDummy, PostconditionsDummy {
     function handler_functionDummy(uint8 dummyArg) public {
         dummyArg = functionDummyPreconditions(dummyArg);
 
-        _functionDummyCall(dummyArg);
+        fl.doFunctionCall(
+            dummyContractAddress,
+            abi.encodeWithSignature("functionDummy(uint8)", dummyArg),
+            currentActor
+        );
 
         functionDummyPostconditions(dummyArg);
     }
